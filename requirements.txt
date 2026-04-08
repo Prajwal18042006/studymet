@@ -1,0 +1,30 @@
+# StudyMate GPT – Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core LangChain ───────────────────────────────
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-groq==0.1.9
+
+# ── Groq SDK ─────────────────────────────────────
+groq==0.9.0
+
+# ── PDF Processing ───────────────────────────────
+pypdf==4.3.1
+pypdf2==3.0.1
+
+# ── Embeddings (local, no API key needed) ────────
+sentence-transformers==3.0.1
+
+# ── Vector Database ──────────────────────────────
+faiss-cpu==1.8.0
+
+# ── Streamlit UI ─────────────────────────────────
+streamlit==1.37.1
+
+# ── Utilities ────────────────────────────────────
+python-dotenv==1.0.1
+pydantic==2.8.2
+
+# ── Optional (HuggingFace Hub for embeddings) ────
+huggingface-hub==0.24.5
